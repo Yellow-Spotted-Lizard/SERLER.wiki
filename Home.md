@@ -12,9 +12,8 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 
 ## Documents
 
-[Assignment](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Assignment)
-
-[Team Agreement](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Team-Agreement)
+* [Assignment](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Assignment)
+* [Team Agreement](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Team-Agreement)
 
 ## Development environment
 
