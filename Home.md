@@ -12,13 +12,13 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 
 ## Documents
 
-* [Assignment](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Assignment)
-* [Team Agreement](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Team-Agreement)
+* [Assignment](Assignment)
+* [Team Agreement](Team-Agreement)
 
 ## Requirements
 
-[User Stories](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki)
+[User Stories](User-Stories)
 
 ## Development environment
 
-[VS Code Notes](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/VS-Code-Notes)
+[VS Code Notes](VS-Code-Notes)
