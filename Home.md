@@ -10,7 +10,10 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 * Khounkham Phengthalangsy
 * Stone Fang
 
+## Documents
+
+[Assignment](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/Assignment)
+
 ## Development environment
 
 [VS Code Notes](https://github.com/Yellow-Spotted-Lizard/SERLER/wiki/VS-Code-Notes)
-
