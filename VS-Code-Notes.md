@@ -1,5 +1,3 @@
-# VS Code Notes
-
 Here we will put some useful notes about using the VS Code.
 
 ## Markdown preview
