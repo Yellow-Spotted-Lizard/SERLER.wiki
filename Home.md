@@ -22,5 +22,5 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 ## Development environment
 
 [VS Code Notes](VS-Code-Notes)  
-[Wiki](Wiki)  
+[Wiki Notes](Wiki-Notes)  
 [Programmer's Guides](Programmer's-Guides)
