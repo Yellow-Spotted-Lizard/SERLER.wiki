@@ -1,4 +1,4 @@
-Here it is provided useful information on programming techniques.
+Here are provided useful information on programming techniques.
 
 ## General
 
@@ -8,7 +8,12 @@ Here it is provided useful information on programming techniques.
 [25 Lessons I’ve Learned as a Developer](doc/25-lessons-ive-learned-as-a-developer.pdf)  
 [_(original)_](https://medium.com/better-programming/25-lessons-based-on-my-experiences-as-a-developer-61644418a3ed)
 
+[7 Habits Of Highly Effective Programmers](https://dev.to/seattledataguy/7-habits-of-highly-effective-programmers-inspired-by-an-ex-google-techlead-humor-4b4k)  
+
 ## React
+
+[Creating an Organized React App](doc/Creating-an-Organized-React-App.pdf)  
+[_(original)_](https://medium.com/swlh/creating-a-create-react-project-e0f022a229ee)
 
 [Create a Basic Like Button in React](doc/Create-a-basic-like-button-in-react.pdf)  
 [_(original)_](https://medium.com/@elle.westervelt/create-a-basic-like-button-in-react-5274a6991385)
@@ -18,3 +23,24 @@ Here it is provided useful information on programming techniques.
 
 [Enhance Your React App With Undo and Reset Abilities](doc/Enhance-your-react-app-with-undo-and-reset-abilities.pdf)  
 [_(original)_](https://medium.com/better-programming/enhance-your-react-app-with-undo-and-reset-abilities-cee6f37af0d9)
+
+[React Forms with Formik HOCs and Functional Components](doc/React-Forms-with-Formik-HOCs-and-Functional-Components.pdf)  
+[_(original)_](https://medium.com/@rossbulat/react-forms-with-formik-hocs-and-functional-components-df394afd2039)
+
+__Jim's Note:__ For Ass2 you will need to create some forms (e.g. a search form)
+
+    Formik has become the most adopted form management tool for React with the goal of simplifying the process of building and maintaining forms. Formik provides form context, defining the underlying structure for managing a form with a small range of importable components and HOCs. With the problem of form context solved with Formik, developers are free to focus on the behaviour they are aiming to achieve from their forms.
+
+## Testing 
+
+[Testing in React with Jest and Enzyme: An Introduction](doc/Testing-in-React-with-Jest-and-Enzyme-An-Introduction.pdf)  
+[_(original)_](https://medium.com/@rossbulat/testing-in-react-with-jest-and-enzyme-an-introduction-99ce047dfcf8)  
+
+
+[Test Driven Development in React with Jest and Enzyme](doc/Test-Driven-Development-in-React-with-Jest-and-Enzyme.pdf)  
+[_(original)_](https://medium.com/@rossbulat/test-driven-development-in-react-with-jest-and-enzyme-2a6cf2cc3071)  
+
+## Security
+
+[Beginner’s guide to OAuth: Understanding access tokens and authorization codes](https://dev.to/risafj/beginner-s-guide-to-oauth-understanding-access-tokens-and-authorization-codes-2988)  
+
