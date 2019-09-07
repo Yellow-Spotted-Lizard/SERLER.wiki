@@ -16,3 +16,9 @@ To display the Git Graph, move to the Source Control view (^⇧G), then press 'V
 The figure below shows the example of Git Graph view.
 
 ![Git-Graph-Example](img/Git-Graph-Example.png)
+
+## PDF Viewer
+
+You can view PDF-files right into VS Code. To do that, you have to use the _'vscode-pdf'_ extension.
+
+![vscode-pdf-Extension](img/vscode-pdf-Extension.png)
