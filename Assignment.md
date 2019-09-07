@@ -33,11 +33,11 @@ This describes the main modules and ideas and workflow of the product (SERLER) a
 Peter mentioned that the highest priority for him 
 1. is to allow registered  users (practitioners, researchers, students) to be able to search for relevant information in the SERLER repository.
 
-The next thing would be 
+    The next thing would be 
 
 2. to be able to display the info nicely. 
 
-Then, in order of importance:
+    Then, in order of importance:
 
 3. to be able to get submissions from the “crowd”
 
