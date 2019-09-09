@@ -76,4 +76,4 @@ Wiki is the preferable way to document everything needed. We have two wiki syste
 # Testing
 
 - We use automatic test. All test cases should pass before a feature can be merged
-- TBD: every feature should come with unit test cases and it is the responsibility of the feature developer
+- *__TBD: every feature should come with unit test cases and it is the responsibility of the feature developer__*
