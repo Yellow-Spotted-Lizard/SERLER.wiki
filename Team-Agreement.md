@@ -53,13 +53,11 @@ It seems to be impossible to hold daily stand-up meetings in person or even remo
 
 Wiki is the preferable way to document everything needed. We have two wiki systems: AUT Blackboard wiki and Github repo wiki. In order to not confuse team members, we need to *__(TBD:) make decision on what kind of documents should be put into which wiki. (one obvious rule is that the evidence portfolio should be put in Blackboard wiki)__*
 
-
 # Product Owner availability
 
 - Email
 - Attendance at lecture on every Tuesday
 - *__TBD: Slack channel?__*
-
 
 # User Stories
 
