@@ -12,9 +12,9 @@ The team agreement is to increase communication/collaboration efficiency, reduce
 
 # Content of Team Agreement
 
-Team agreement is about how our team work together, and NOT about the project we work on.
+Team agreement is about how our team work together, and __NOT__ about the project we work on.
 
-example: requirement analysis or decisions on libraries/tools of SERLER should not be put into Team Agreement. 
+Example: requirement analysis or decisions on libraries/tools of SERLER should not be put into Team Agreement. 
 
 
 # Team Goal
