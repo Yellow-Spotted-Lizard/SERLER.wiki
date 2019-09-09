@@ -5,7 +5,7 @@ The Team Agreement is created and maintained by the team in a way of mutual agre
 - A rule can be created, modified or removed only if it's agreed by all team members.
 
 
-# Purpose of Team Agreement
+### Purpose of Team Agreement
 
 The team agreement is to increase communication/collaboration efficiency, reduce communication cost and errors/misunderstandings, and ultimately bring high performance of team working. 
 
