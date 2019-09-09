@@ -22,7 +22,8 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 
 ## Development process
 
-[Work Guidance](Work-Guidance)
+[Work Guidance](Work-Guidance)  
+
 [Agile](Agile)  
 [Team Agreement Resources](Team-Agreement-Resources)  
 [Journal](Journal)  
