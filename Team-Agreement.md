@@ -21,7 +21,7 @@ example: requirement analysis or decisions on libraries/tools of SERLER should n
 
 We have dual goals:
 1. To deliver an excellent product
-2. To learn and practise all aspects of agile software development, and get as much score (i.e. A+) as we can
+2. To learn and practice all aspects of agile software development, and get as much score (i.e. A+) as we can
 
 I think __goal 2 prioritizes goal 1__, in case when they don't align.
 
@@ -51,7 +51,7 @@ It seems to be impossible to hold daily stand-up meetings in person or even remo
 
 # Documentation
 
-Wiki is the preferable way to document everything needed. We have two wiki systems: AUT Blackboard wiki and Github repo wiki. In order to not confuse team members, we need to *__(TBD:) make decision on what kind of documents should be put into which wiki. (one obvious rule is that the evidence portfolio should be put in Blackboard wiki)__*
+Wiki is the preferable way to document everything needed. We have two wiki systems: AUT Blackboard wiki and Github repo wiki. In order not to be confused by using two wikis at the same time, we are going to use Github wiki to put documents because of convenience and easy version control. Finally we can copy it to Blackboard wiki if necessary.
 
 
 # Product Owner availability
