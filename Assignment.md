@@ -1,12 +1,13 @@
 ## List of documents
 
-| Document                   | File                                                           |
-| -------------------------- | -------------------------------------------------------------- |
-| Team Project Descriptor    | SDM INFS809 Assignment 2 Team Development S2 2019 v1.pdf       |
-| Roadmap                    | SDM INFS809 Team Assignment 2 Plan 2019.xlsx                   |
-| Workflow provided by PO    | SERLER Workflow Overview 2019.pdf                              |
-| A sketch of serach screens | SERLER Search Screen Ideas 2019.pdf                      s      | 
-| Info for database          | Information to be stored in the SERLER repository SDM 2019.pdf |
+| Document                     | File                                                           |
+| ---------------------------- | -------------------------------------------------------------- |
+| Team Project Descriptor      | SDM INFS809 Assignment 2 Team Development S2 2019 v1.pdf       |
+| Roadmap                      | SDM INFS809 Team Assignment 2 Plan 2019.xlsx                   |
+| Workflow provided by PO      | SERLER Workflow Overview 2019.pdf                              |
+| A sketch of serach screens   | SERLER Search Screen Ideas 2019.pdf                            | 
+| Info for database            | Information to be stored in the SERLER repository SDM 2019.pdf |
+| Sprint Review checklist      | SDM Ass2 Sprint review checklist S2 2019.pdf                   |
 
 ## Team Project Descriptor 
 
@@ -58,3 +59,10 @@ Peter has made a list of possible info that will extracted from the research pap
 Jim suggests you may want to draw an ERD diagram if you think that will help - maybe not so useful for a non-relational database like MongDB that has no schema? Is there another way of designing the MongoDB database structure?  (Hint Jim is trying to get you to learn about NoSQL database design and data structures).
 
 Is a NoSQL database like MongoDB even suitable for this application?
+
+## Sprint Review checklist  
+
+This will be used to check evidence in each sprint review with Jim  
+
+[Link to the Blackboard](https://blackboard.aut.ac.nz/bbcswebdav/pid-4922030-dt-content-rid-10343046_4/xid-10343046_4)  
+

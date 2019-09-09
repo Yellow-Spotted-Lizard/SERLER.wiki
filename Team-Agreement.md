@@ -12,9 +12,9 @@ The team agreement is to increase communication/collaboration efficiency, reduce
 
 # Content of Team Agreement
 
-Team agreement is about how our team work together, and NOT about the project we work on.
+Team agreement is about how our team work together, and __NOT__ about the project we work on.
 
-example: requirement analysis or decisions on libraries/tools of SERLER should not be put into Team Agreement. 
+Example: requirement analysis or decisions on libraries/tools of SERLER should not be put into Team Agreement. 
 
 
 # Team Goal
@@ -53,13 +53,11 @@ It seems to be impossible to hold daily stand-up meetings in person or even remo
 
 Wiki is the preferable way to document everything needed. We have two wiki systems: AUT Blackboard wiki and Github repo wiki. In order not to be confused by using two wikis at the same time, we are going to use Github wiki to put documents because of convenience and easy version control. Finally we can copy it to Blackboard wiki if necessary.
 
-
 # Product Owner availability
 
 - Email
 - Attendance at lecture on every Tuesday
 - *__TBD: Slack channel?__*
-
 
 # User Stories
 
