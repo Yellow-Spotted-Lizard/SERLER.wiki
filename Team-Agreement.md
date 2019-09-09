@@ -20,27 +20,25 @@ Example: requirement analysis or decisions on libraries/tools of SERLER should n
 # Team Goal
 
 We have dual goals:
-1. To deliver an excellent product
-2. To learn and practice all aspects of agile software development, and get as much score (i.e. A+) as we can
+1. To learn and practice all aspects of agile software development, and get as much score __(i.e. A+)__ as we can
+2. To deliver an excellent product
 
-I think __goal 2 prioritizes goal 1__, in case when they don't align.
-
+The goal number 1 has higher priority compare to goal 2.
 
 # Roles
 
-Since our main purpose is learning and practising, so anyone is not limited to a certain role, i.e. each team member can contribute as any role including project manager, developer, tester, scrum master, etc. So actually we are working in a completely decentralized/peer2peer way.
-
+Since our main purpose is learning and practicing, so anyone is not limited to a certain role, i.e. each team member can contribute as any role including project manager, developer, tester, scrum master, etc. So actually we are working in a completely decentralized/peer2peer way.
 
 # Meetings
 
 Taking into account the lack of availability of in-person gathering:
 
 ## Face-to-face
-- 2 face-to-face meeting in one sprint: spring planing & spring review.
-- *__TBD: since one spring lasts 2 weeks, we can add another face-to-face meeting in the mid sprint if necessary. (Or can be audio/video meeting if got much time)__* 
+- 2 face-to-face meeting in one sprint: sprint planing & sprint review.
+- We can add another face-to-face meeting in the mid sprint if necessary (Or can be audio/video meeting if got much time) 
 
 ## Daily stand-up
-It seems to be impossible to hold daily stand-up meetings in person or even remotely. So I propose we don't have daily stand-ups but instead:
+It seems to be impossible to hold daily stand-up meetings in person or even remotely, so we don't have daily stand-ups but instead:
 
 - Story related discussion: by commenting directly under that story 
 - Discussion not obviously related to any story: on-demand discussions in asana conversations or slack channel
@@ -57,13 +55,16 @@ Wiki is the preferable way to document everything needed. We have two wiki syste
 
 - Email
 - Attendance at lecture on every Tuesday
-- *__TBD: Slack channel?__*
+- Slack channel  
+
+__WARNING:__ The last point has to be discussed with Jim
 
 # User Stories
 
+- All stories have to be prioritized by PO
+- The team decides which stories will be developed in current sprint base on story priority
 - Anyone can add new stories to backlog
-- The team decides which stories will be developed in current sprint.
-
+- Information about new stories has to be sent all team members
 
 # Development
 
