@@ -65,16 +65,17 @@ __WARNING:__ The last point has to be discussed with Jim
 - The team decides which stories will be developed in current sprint base on story priority
 - Anyone can add new stories to backlog
 - Information about new stories has to be sent all team members
+- Effort for each implementation has to be recorded to give the information for future planning
 
 # Development
 
 - Tasks should be done on time by the assignee
 - Any blocking issue or delaying factor should be informed to the team promptly
 - We follow Git Flow convention preferably
-- *__TBD: code can be merged into develop and master branch only by pull request?__* 
-- *__TBD: code review required before merging into develop branch?__* 
+- Code can be merged into master branch only by pull request 
+- Code review required before merging into develop branch 
 
 # Testing
 
 - We use automatic test. All test cases should pass before a feature can be merged
-- *__TBD: every feature should come with unit test cases and it is the responsibility of the feature developer__*
+- Every feature should come with unit test cases and it is the responsibility of the feature developer
