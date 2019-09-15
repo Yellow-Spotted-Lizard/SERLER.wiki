@@ -1,4 +1,4 @@
-# Submission Workflow
+# Submitting Workflow
 
 ![Submit-Use-Cases.png](img/Submit-Use-Cases.png)  
 
