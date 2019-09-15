@@ -25,6 +25,8 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 [Use Case Diagrams](Use-Case-Diagrams)  
 [Users](Users)  
 [User Registration](User-Registration)  
+[Submitting](Submitting)  
+[Search](Search)  
 
 ## Development process
 
