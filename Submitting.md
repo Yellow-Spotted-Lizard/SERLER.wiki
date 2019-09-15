@@ -1,6 +1,6 @@
 # Submitting a study  
 
-![Submit-Use-Cases](img/Submit-Use-Cases.png)  
+![Submit-Classes.png](img/Submit-Classes.png)  
 
 # Repository
 
