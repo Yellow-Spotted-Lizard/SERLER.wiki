@@ -14,11 +14,14 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 
 * [Assignment](Assignment)
 * [Team Agreement](Team-Agreement)
+* [System of sharing information]
+* [Initial list of possible risks]
 
 ## Requirements
 
 [Product Owner Interviews](Product-Owner-Interviews)  
 [User Stories](User-Stories)  
+[List of non-functional requirements]
 
 ## Models  
 
