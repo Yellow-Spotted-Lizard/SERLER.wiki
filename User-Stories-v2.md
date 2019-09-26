@@ -1,0 +1,1 @@
+As an analyst, I want to register in the system so that I can get the ability to work with the articles that are required extraction of bibliographical information.
