@@ -13,7 +13,8 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 ## Documents
 
 * [Assignment](Assignment)
-* [Team Agreement](Team-Agreement)
+* [Team Agreement](Team-Agreement)  
+* [Definition of Done and Ready](Definition-of-Done-and-Ready)  
 * [System of sharing information](System-of-sharing-information)
 * [Initial list of possible risks](Initial-list-of-possible-risks)
 
