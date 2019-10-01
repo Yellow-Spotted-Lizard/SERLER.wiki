@@ -1,3 +1,50 @@
+# Sprint 1 review meeting
+
+**Date**: 27-Sep-2019
+
+## Photo
+
+placeholder_delete_me
+
+## Feedback from the PO
+
+The feature in first priority is a search box,
+but we did some work not in the highest priority. we can simulate other things and get the first priority done. If there is nothing deliverable done in a sprint, that's fine but just let the PO know.
+
+## What we learned from Jim on this review meeting
+
+- The main purpose of sprint meeting is to get **feedback** from PO
+    
+    * Show PO the product, ask him questions and let him talk.
+    * Get feedback on what we have done
+
+- Don't surprise the PO. Update with Peter promptly and tell the truth
+
+- Purpose of this project: This is not about making SERLER, it's about learning how to work together/make decisions. **Make mistakes and learn.**
+
+- Sprint goal need to be precise
+
+- The Agile way: 
+
+    + implement a minimum product first and deliver something more in each sprint
+    + value working product than document
+    + think deeper
+
+- For the incoming sprint: 
+
+    + Estimate how much can be committed. The final marking is primarily based on how much you delivered among you committed.
+    + use data you got from the last sprint
+    + unit test
+        - understand how to do testing
+        - testing is as important as coding
+        - testing as documentation.
+
+# Sprint 1 retrospective meeting
+
+## Photo
+
+placeholder_delete_me
+
 # Meeting 2  
 
 __Date:__ 10/09/2019
