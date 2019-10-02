@@ -4,7 +4,7 @@
 
 ## Photo
 
-placeholder_delete_me
+![sprint1-review.jpg](img/sprint1-review.jpg)
 
 ## Feedback from the PO
 
