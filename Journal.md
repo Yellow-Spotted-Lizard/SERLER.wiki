@@ -45,6 +45,19 @@ but we did some work not in the highest priority. we can simulate other things a
 
 placeholder_delete_me
 
+# Preparation to Sprint 1 Retrospective
+
+__Date:__ 27/09/2019
+
+## Agenda
+
+1. Check what has done
+1. Prepare the plan of presentation
+
+## Photo
+
+![Preparation-to-Sprint-1-Retrospective.jpeg](img/Preparation-to-Sprint-1-Retrospective.jpeg)
+
 # Meeting 2  
 
 __Date:__ 10/09/2019
