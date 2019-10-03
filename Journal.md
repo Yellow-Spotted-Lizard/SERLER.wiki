@@ -1,4 +1,4 @@
-# Sprint 1 review meeting
+# Sprint 1 review meeting (Meeting 6)
 
 **Date**: 27-Sep-2019
 
@@ -39,13 +39,13 @@ but we did some work not in the highest priority. we can simulate other things a
         - testing is as important as coding
         - testing as documentation.
 
-# Sprint 1 retrospective meeting
+# Sprint 1 retrospective meeting (Meeting 5)
 
 ## Photo
 
-placeholder_delete_me
+![Meeting-1-with-Peter.jpg](img/Meeting-1-with-Peter.jpg)
 
-# Preparation to Sprint 1 Retrospective
+# Preparation to Sprint 1 Retrospective (Meeting 4)
 
 __Date:__ 27/09/2019
 
@@ -57,6 +57,12 @@ __Date:__ 27/09/2019
 ## Photo
 
 ![Preparation-to-Sprint-1-Retrospective.jpeg](img/Preparation-to-Sprint-1-Retrospective.jpeg)
+
+# Meeting 3  
+
+__Date:__ 26/09/2019
+
+It was an __incomplete__ meeting. Only Chris and Oleg attended. The discussion was mostly dedicated to architectural aspects.
 
 # Meeting 2  
 
