@@ -40,6 +40,10 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 [Team Agreement Resources](Team-Agreement-Resources)  
 [Journal](Journal)  
 
+## Tips by Jim
+
+[Most Common Learnings from Sprint](Most-Common-Learnings-from-Sprint)
+
 ## Development environment
 
 [VS Code Notes](VS-Code-Notes)  
