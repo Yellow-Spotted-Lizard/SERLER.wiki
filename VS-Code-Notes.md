@@ -22,3 +22,7 @@ The figure below shows the example of Git Graph view.
 You can view PDF-files right into VS Code. To do that, you have to use the _'vscode-pdf'_ extension.
 
 ![vscode-pdf-Extension](img/vscode-pdf-Extension.png)
+
+## Code formatting
+
+Format code shortcut ⇧⌥F
