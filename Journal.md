@@ -1,6 +1,6 @@
 # Sprint 1 review meeting (Meeting 6)
 
-**Date**: 27-Sep-2019
+**Date**: 1-Oct-2019
 
 ## Photo
 
