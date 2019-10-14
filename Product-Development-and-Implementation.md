@@ -63,3 +63,31 @@ Two types of queries: atomic and compound.
           "op": "$not",
           "query": object  // object of a query
         }
+
+- An example:
+
+        {
+            “op”: “$and”,
+            “queries”: [
+                {
+                    “op”: “$match”,
+                    “field”: “title”,
+                    “value”: “tdd”
+                },
+                {
+                    “op”: “$and”,
+                    “queries”: [
+                        {
+                            “op”: “$ge”,
+                            “field”: “date”,
+                            “value”: 2009
+                        },
+                        {
+                            “op”: “$le”,
+                            “field”: “date”,
+                            “value”: 2019
+                        }
+                    ]
+                }
+            ]
+        } 
