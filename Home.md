@@ -10,6 +10,11 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 * Khounkham Phengthalangsy
 * Stone Fang
 
+## Assignments to Hand-in
+
+* [Evidence Log](Evidence-Log) (20%)
+* [Team Capability and Learning Portfolio](Team-Capability-and-Learning-Portfolio) (50%)
+
 ## Documents
 
 * [Assignment](Assignment)
