@@ -12,4 +12,27 @@
 
 ## Capability with Tools
 
+Show evidence of the use of all tools used, including:
+
+  - screenshots
+  - set up instructions
+  - configuration files
+ 
+### Git/GitHub
+
+### TravisCI
+
+### Unit testing
+
+#### Mocha/Chai
+
+#### Cucumber/Selenium
+ 
+### Heroku
+     
+### Team Workflow Board: Asana (or similar)
+
+> with user stories and acceptance tests and regular update by all team members
+
+
 ## Product Quality Assurance
