@@ -69,9 +69,117 @@ When we committed and pushed the changes, the Wiki page will be updated automati
 
 ## TravisCI
 
+We use TravisCI as our Continuous Integration (CI) system. Simply speaking, when new changes are pushed to a branch or a new pull request is created, TravisCI job will be triggered automatically. The jobs typically contain automatic build and test, but can also be customized, e.g. we made automatic deployment on the develop branch after the success of testing. Here is a screenshot of recent runs:
+
+![TravisCI recent jobs](img/capacity-tools/travis-ci-recent-runs.png)
+
+### Setup instructions
+
+To setup TravisCI, first grant permission to Github repository. This can be done by clicking the "Manage repositories on GitHub" button at TravisCI's setting page, and then set "Repository access" at Github's setting page. It can be configured either apply TravisCI on all repositories, or only selected ones.
+
+![TravisCI settings](img/capacity-tools/travis-ci-setup.png)
+
+![Github settings for TravisCI](img/capacity-tools/github-travis-ci-all.png)
+
+To run TravisCI jobs appropriately, it is required to setup the configuration file, as described in next section.
+
+### Configuration files
+
+A '.travis.yml' file under the root of repository is required for TravisCI. Our .travis.yml file is here: <https://github.com/Yellow-Spotted-Lizard/SERLER/blob/master/.travis.yml>
+
+First it is specified that this is a NodeJS project by
+
+```yaml  
+  language: node_js 
+  node_js:
+    - "node"
+```
+
+We also specified the NodeJS version in "package.json" file:
+
+```json
+  "engines": {
+    "node": ">=10.0.0"
+  },
+```
+
+Then it is declared the requirement of MongoDB:
+
+```yaml
+  services:
+    - mongodb
+```
+
+Then we add a "deploy" task to do automatic deployment once the build and test are successful. The following piece of code specified that the project will be deployed to Heroku, only on "develop" branch, and the Heroku application name is "yellow-spotted-lizard-serler".
+
+```yaml
+  deploy:
+    provider: heroku
+    api_key: 9439cfbd-fa1f-450e-b67e-ac3fcd9c252a
+    on: develop
+    app:
+      develop: yellow-spotted-lizard-serler
+```
+
+The next section is the configuration on notification to Slack. We use Slack as our daily communication tool so it would be convenient if we can get notified once a TravisCI has finished either successfully or not. In this part, we made TravisCI always send notification on both success and failure to a certain Slack channel (so the TravisCI notifications won't be mixed with other messages, which is more readable). Here is a snapshot of our Slack channel for TravisCI:
+
+![Slack Channel for TravisCI](img/capacity-tools/travis-ci-slack-notification.png)
+
+### A Typical run log of TravisCI
+
+Here is screenshots of logs from a typical TravisCI job. First it setup environments, and then run `npm ci` command. In this phase, it first install all dependencies by `npm install` command, and then it run a `postinstall` because we add this hook in our "package.json" file to build React project into a static file for deployment environment. Then a `npm test` command will be executed to run all test cases.
+
+![TravisCI log](img/capacity-tools/travis-ci-run-detail.png)
+
+![TravisCI log(cont)](img/capacity-tools/travis-ci-run-detail-2.png)
+
+After all test cases pass, it will run deployment to heroku:
+
+![TravisCI log(cont)](img/capacity-tools/travis-ci-run-detail-3.png)
+
 ## Unit testing
 
+We use Mocha, Chai with chai-http & chai-things to test the back-end APIs. Chai-http is a library for test web apps, and chai-things is a library for more convenient and readable assertion.
+
 ### Mocha/Chai
+
+#### Installation
+
+To use Mocha/Chai for testing first we need to install them in our back-end project with commands
+
+```bash
+npm install --save-dev mocha chai chai-http chai-things
+```
+
+Here we use `--save-dev` for dependencies only at development stage instead of running stage, because testing tools are not required at runtime. The result is shown in our ["package.json" file](https://github.com/Yellow-Spotted-Lizard/SERLER/blob/master/api/package.json):
+
+```json
+  {
+    "devDependencies": {
+      "chai": "^4.2.0",
+      "chai-http": "^4.3.0",
+      "mocha": "^6.2.1"
+    }
+  }
+```
+
+We also add a script to run test:
+
+```json
+  {
+    "scripts": {
+      "test": "mocha --exit"
+    }
+  }
+```
+
+#### Write test cases
+
+Then add test cases to our project. All test cases are here: <https://github.com/Yellow-Spotted-Lizard/SERLER/tree/develop/api/test>. The following snapshot is a piece of code of typical test case with Mocha/Chai:
+
+![A Test Case](img/capacity-tools/mocha-chai-code.png)
+
+#### Run log
 
 ### Cucumber/Selenium
  
