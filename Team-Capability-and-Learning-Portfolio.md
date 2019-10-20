@@ -16,6 +16,28 @@
 
 ### GitHub is useful for teamwork
 
+In addition to hosting our code, the main attraction of GitHub is that it is a collaboration tool. 
+
++ Pull requests are a good way to contribute independently to the repository. Then we can send a pull request to merge our code changes.
+
++ Each repository can create GitHub wiki, making it easy to put source code and documents in the same repository. We use GitHub Wiki to store our files and data, such as team agreement.
+
+### Involve all team members in the meeting
+
+At team meetings, if everyone is involved in the discussion, we are more likely to reach a consensus. 
+
++ From the first meeting, we reached a consensus that participation is not only welcome, but also an integral part of the decision-making process.
+
++ We would like to thank each team member for every participation. Each of us will respond accordingly to show that we have heard and understood each other's contributions, such as "I'm glad you asked this question" or "this is a good proposal" to praise others. In addition, team members also use some non-verbal ways such as eye contact and nodding to thank team members for their participation.
+
+### Working with no team roles
+
+Our main purpose is to learn and practice, so everyone is not limited to a specific role. Each team member can play any role, including project manager, developer, tester and scrum master. This means that everyone on the team can write user stories, code, test and even organize meetings. For example, if a member of the team needs help from other members on some work, he or she may need face-to-face communication. Then he or she can suggest a team meeting.
+
+### The team agreed on the decision
+
+We clearly know that in order to reach an agreement, the team must have a discussion guideline or guidance. Therefore, at the first meeting, we agreed on a set of guidelines for making decisions:
+
 
 
 # Product Architecture
