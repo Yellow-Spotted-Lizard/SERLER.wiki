@@ -179,12 +179,75 @@ Then add test cases to our project. All test cases are here: <https://github.com
 
 ![A Test Case](img/capacity-tools/mocha-chai-code.png)
 
+In this case, we first import required libraries, and then do several setups like tell Chai to use chai-http and chai-things. Then the test cases is started by the `it()` function of Mocha, and it's a good idea to group test cases by the `describe()` feature. With `describe()` and `it()`, we can also specify which test cases will be executed when running Mocha by
+
+`mocha --grep <pattern>`
+
+Then only the test suites or test cases match that `<pattern>` will run.
+
+With chai-http, we can directly test the express app imported from our 'app.js' file and send HTTP request to it. In this case, we asserted that the HTTP response should be an array with a length of 1. 
+
+With chai-things, we can do assertions on elements in an array of objects. For example, our API will return search results as a JSON array of objects:
+
+```json
+[
+  {
+    // a document
+    "title": "...",
+    "authors": [],
+  },
+  {
+    //... more documents
+  }
+]
+```
+
+Then we can assert on the `title` property of one element by `res.body.should.be.to.include.something.that.has.property('title', '...')`.
+
 #### Run log
 
 ### Cucumber/Selenium
- 
+
 ## Heroku
-     
+
+We use heroku as the application hosting platform. The app address is <https://yellow-spotted-lizard-serler.herokuapp.com>.
+
+### Screenshot
+
+Screenshots of the settings and application:
+
+![Overview of settings](img/capacity-tools/heroku-app-overview.png)
+
+![Deployed Application](img/capacity-tools/heroku-app.png)
+
+### Setup Instruction
+
+We setup Heroku app in two ways: manual deployment and automatic deployment from TravisCI.
+
+#### Manual Deployment
+
+To setup Heroku application, first need to install Heroku CLI tool following official guild, then run `heroku login` for authentication so that the subsequent operations can be permitted.
+
+Then create a new Heroku app, "yellow-spotted-lizard-serler" in our case, with `heroku create yellow-spotted-lizard-serler`. This command will create a remote Git repository on Heroku, as can be seen by `git remote -v`:
+
+```
+stone SERLER% git remote -v
+heroku	https://git.heroku.com/yellow-spotted-lizard-serler.git (fetch)
+heroku	https://git.heroku.com/yellow-spotted-lizard-serler.git (push)
+origin	git@github.com:Yellow-Spotted-Lizard/SERLER.git (fetch)
+origin	git@github.com:Yellow-Spotted-Lizard/SERLER.git (push)
+```
+
+Then we can deploy our code simply with `git push` command. In addition, we want to push our codes in develop branch instead of master, but the remote repository on Heroku is using master branch, so we need to push local develop branch to remote master branch by
+
+```bash
+git push heroku develop:master
+```
+
+#### Setup for automatic deployment from TravisCI
+
+
+
 ## Team Workflow Board: Asana
 
 > with user stories and acceptance tests and regular update by all team members
