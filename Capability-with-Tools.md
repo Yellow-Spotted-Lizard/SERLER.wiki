@@ -1,6 +1,6 @@
 # Capability with Tools
 
-Show evidence of the use of all tools used, including:
+This section will show evidence of the use of all tools used, including:
 
   - screenshots
   - set up instructions
@@ -218,13 +218,7 @@ To setup Heroku application, first need to install Heroku CLI tool following off
 
 Then create a new Heroku app, "yellow-spotted-lizard-serler" in our case, with `heroku create yellow-spotted-lizard-serler`. This command will create a remote Git repository on Heroku, as can be seen by `git remote -v`:
 
-```
-stone SERLER% git remote -v
-heroku	https://git.heroku.com/yellow-spotted-lizard-serler.git (fetch)
-heroku	https://git.heroku.com/yellow-spotted-lizard-serler.git (push)
-origin	git@github.com:Yellow-Spotted-Lizard/SERLER.git (fetch)
-origin	git@github.com:Yellow-Spotted-Lizard/SERLER.git (push)
-```
+![Heroku Git Remote](img/capacity-tools/heroku-git-remote.png)
 
 Then we can deploy our code simply with `git push` command. In addition, we want to push our codes in develop branch instead of master, but the remote repository on Heroku is using master branch, so we need to push local develop branch to remote master branch by
 
@@ -234,11 +228,48 @@ git push heroku develop:master
 
 #### Setup for automatic deployment from TravisCI
 
+We also setup automatic deployment from TravisCI so that we don't need to deploy the code manually after each change. To achieve this, first to create a token for Heroku's app by `heroku auth:token`. Then we add configuration in .travis.yml for auto deployment:
 
+```yaml
+deploy:
+  provider: heroku
+  api_key: 9439cfbd-fa1f-450e-b67e-ac3fcd9c252a
+  on: develop
+  app:
+    develop: yellow-spotted-lizard-serler
+```
 
-## Team Workflow Board: Asana
+This will deploy "develop" branch to heroku on each push. We also configured to get notification from TravisCI in Slack so we will know when the deployment is ready.
+
+## Team Workflow Board: Asana & Instagantt
 
 > with user stories and acceptance tests and regular update by all team members
 
+We use Asana to manage user stories and track our tasks. Also we use Asana's conversation feature for general discussions. Here are some screenshots from Asana story list, board view, and conversations.
+
+![Asana Story List Screenshot 1](img/Asana-at-Meeting-2.png)
+
+![Asana Story List Screenshot 2](img/capacity-tools/asana-stories.png)
+
+![Asana Board View](img/capacity-tools/asana-board-view.png)
+
+![Asana Conversations](img/capacity-tools/asana-conversation.png)
+
+We also use Instagantt to plot charts of our user stories:
+
+![Instagantt Diagram](img/Instagantt-Initial.png)
+
 ## Daily Communication: Slack
 
+We use Slack as a daily communication tool. We setup some channels for different use. At first we have the '#serler' channel for daily discussion, however the conversations are mixed with notifications from Asana, so later we created the '#serler-daily' for daily communication and '#serler-asana' to receive notifications from Asana. Also we have the '#travis-ci' channel to receive notifications from TravisCI on the completion of each job.
+
+![Slack Channel SERLER](img/capacity-tools/slack-serler.png)
+![Slack Channel SERLER Daily](img/capacity-tools/slack-daily.png)
+
+We have Asana integrated with Slack on creation or changes on Asana's stories. With this we can also operate Asana stories in Slack.
+
+![Slack Channel Asana](img/capacity-tools/slack-asana.png)
+
+We have TravisCI integrated with Slack so that we can get notified on each TravisCI job completed. We can click the links to the build job number and git version number to jump to job details and code changes, respectively. Screenshot:
+
+![Slack Channel TravisCI](img/capacity-tools/slack-travis-ci.png)
