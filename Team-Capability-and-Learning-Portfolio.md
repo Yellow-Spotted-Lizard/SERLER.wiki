@@ -30,18 +30,12 @@ Analyst is a type of SERL users to handle the data extraction once the articles 
 Searchers is the main target end users of SERL. The most significance of searchers is about retrieving the desired articles from the SERL quickly and less effort. With this value, the team spent the most effort on the design of searching screen and identification the elements of articles in order to display on the search screen. The team considers  
 
 ### A list of non-functional (quality) requirements is shown with a description of how they were incorporated into the product and how they were tested.
-
 These are some of the non-functional requirements in the product. Some of them were implemented.
-
 1.Responsive user interface. When changing the size of the window of the browser or accessing the product from a mobile device, the main application menu transforms according to the used viewport size. This feature was tested by accessing the product through mobile phone. However, the test was failed due to some bugs need to be fixed. 
-
 2.Saving the state of all controls while switching between pages. This feature is planned to test by login the system and perform the switching from first page of product to second page. Then switch back to first page again. All the previous control status of the first page must be remaining the same.
-
 3. Not using cookies. All saving logic has been implemented using the browser local storage. So the product does not have the privacy problems related to using the cookies. The feature is planned to test by login the SERLER with user name and password. After logging out the system, then check the cookies on the server site. The personal information must be not stored on the cookies. 
-
 4.User-based security. Because of the existence different kind of users of the product is necessary to implement user-based story. Working on the project we have not got user stories about security, but multi-user mode has been claimed in the description of the product. We include user-based security on preparation phase (before Sprint1) because embedding the feature on the late stages is problematic. This feature is planned to test by login to the system in different role of users. The appropriate features should be visible to each user role.
-
-5. Availability: the SERLER must be accessible 24/7. Business continuous plan is documented and it has to be regularly tested. This feature is planned to test by running the SERLER a week up to 24 hours in a day. The system log need to be check to ensure that no interruption incur during the day.
+5.Availability: the SERLER must be accessible 24/7. Business continuous plan is documented and it has to be regularly tested. This feature is planned to test by running the SERLER a week up to 24 hours in a day. The system log need to be check to ensure that no interruption incur during the day.
 
 # Forecasting commitment deliverables and checking on progress (Planning and Monitoring)
 
