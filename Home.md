@@ -27,7 +27,8 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 
 [Product Owner Interviews](Product-Owner-Interviews)  
 [User Stories](User-Stories)  
-[List of non-functional requirements](List-of-non-functional-requirements)
+[List of non-functional requirements](List-of-non-functional-requirements)  
+[Implemented non-functional requirements](Implemented-non-functional-requirements)  
 
 ## Models  
 
@@ -47,7 +48,8 @@ The SERLER abbreviation stands for Software Engineering Research Lab Evidence Re
 
 ## Tips by Jim
 
-[Most Common Learnings from Sprint](Most-Common-Learnings-from-Sprint)
+[Most Common Learnings from Sprint](Most-Common-Learnings-from-Sprint)  
+[Questions for final Sprint Review](Questions-for-final-Sprint-Review)  
 
 ## Development environment
 
