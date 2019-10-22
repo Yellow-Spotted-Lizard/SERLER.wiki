@@ -63,6 +63,8 @@ We also have an agreement about user stories. The team decides which stories to 
 
 # Code craft
 
+[Code Craft](Code-Craft)
+
 # Capability with Tools
 
 [Capability with Tools](Capability-with-Tools)
