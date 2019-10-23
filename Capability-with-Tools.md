@@ -270,8 +270,6 @@ This will deploy "develop" branch to heroku on each push. We also configured to 
 
 ## Team Workflow Board: Asana & Instagantt
 
-> with user stories and acceptance tests and regular update by all team members
-
 We use Asana to manage user stories and track our tasks. Also we use Asana's conversation feature for general discussions. Here are some screenshots from Asana story list, board view, and conversations.
 
 ![Asana Story List Screenshot 1](img/Asana-at-Meeting-2.png)
