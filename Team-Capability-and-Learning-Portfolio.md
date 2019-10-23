@@ -46,6 +46,32 @@ These are some of the non-functional requirements in the product. Some of them w
 
 # Thinking about what could go wrong and trying to avoid it happening or limit the impact if it does (Risk management)
 
+### Describe a list of the Top 3 risks that could jeopardise successful product development (in the eyes of your team and PO) and how you will reduce the chance they could happen and/or the impact they would have on re-work or quality of the product. 
+
+According to the actual progress of product development and how team work together, top three risks are identified due to they have delayed the success of product development.
+
+Using development tools: A number of the development tools is new to the team although who already has some good programming language still encountering some issues during the coding and taking time to figure out. Learning new tools (frameworks), understanding built-in libraries of tools as well as make use them in the product development is really the critical issue. For instance, NodeJS, React, MongoDB, Travis CI, Heroku and some testing tools like cucumbers. The integration between these tools in order to make the product works is another critical time consuming and delay the process.  In order to mitigate this risk, as one of the team members is good at using these tools, he may spend time to give quick explanation as well as demonstrate how to use these tools. One or two hours should be spent with teammates to illustrate how the tools work and make use its libraries. This could build the fundamental understanding for the teammates then he/she could continue himself-learning. 
+
+- Communication: It is true that many tools are used for internal team communication as well as communicate with product owner. However, online communication is not enough to have same understanding especially among teammates. It is difficult to understand each other when writing somethings in different English writing style. Different teammates has different level of English writing ability. It is hard and spend more time to obtain the same understanding for a story. Some technical terms are more worst and sometimes unable to understand each other via online communication scheme .To improve the communicate in the team, more face to face communicate is required. The body language and giving example during explanation could help to obtain the correct understanding.
+
+- Time constraint: with the limitation of teammate capacity on using the new development tool and communication for product development, the longer time is necessary for development the product to meet the first priority of product owner. In addition, every teammate has another assignment from other papers which have to complete simultaneously. It seems to be the big issue to schedule the right time for everyone. To improve this, a time management strategy is requires. Teammates should share tasks of other papers with expected time consumption and completion date, then plan together how to allocate times for SERLER product development.
+
+### Discuss how these were updated during development. Show examples. 
+
+Despite not all risks were figured out during the development, some of them were improved. Using the new development tools was better progressed after obtaining the explanation and exploring different ways of explanation from internet. For instance, using the cucumber for unit test, the teammate could configure the cucumber framework with selenium to do the unit test for front-end of the product.
+
+- Communication: After spending more time on face to face meeting rather than online chatting in the sprint review as well as retrospective, teammates can gain better understanding on how to work as a team. Some limitation of a teammate was improved and could contribute to the entire team’s effort. For instance, one of the tasks was about data uploading for the mock test. Some articles were loaded into the database by using executing the prepared java script files (study-service.js)
+
+- As the earlier stage of the development, the team had different available time and impact the scheduling of face to face meeting. Later on after sprint 2 review with PO and lecturer, the face to face meeting was conducted more than an hour. For instance, the sprint planning meeting for sprint 3 was held more than an hour and the meeting produced the final list of user stories for the sprint 3 and submit to PO.      
+
+### An example of impediments during the “daily” planning, “standup meetings” with examples and how they were resolved. 
+
+One of the obstacles during the daily planning was about availability time, the matching available time is one of the main issues for team to commit the completion of project tasks. To solve this problem, teammates had sharing dedication and help each other to solve some assigned tasks. For instance, Stone and Oleg spent the most effort to the product development as both of them have good programming language skills, while they also guide Chris and Khounkham to complete some of the assigned tasks (mock data preparation and Unit test). One of the “standing up meeting” concerns is about  how to deliver the high priority feature of product, entire requirements were written as user stories but insufficient time to implement them, whereas team should focus on development the highest priority requirements of SERLER. To overcome this problem, team review the feedback from the lecturer and then re-prioritized the highest user stories for development.  
+
+### How was the risk of misunderstanding the PO lessened with example.
+
+More frequent face to face communication between development teams and product owners, the more risks could be mitigated. It is essential to have quick process of development, and seek feedback from product owners or even fast failed then fast fixed. In order to be avoid off track the main purpose of PO, the team has to bear in mind that what is the most value of product owner. This could definitely guide development to be on track and do not miss the core part of product. For instance, in the first sprint review meeting with PO, the team present the login screen of the SERLER which is not stated in the product backlog. This misunderstanding was solved after PO pointed out that the team MUST deliver the core value of the product as priority rather than others.
+
 # Working Collaboratively
 
 ### Daily communication and planning meetings help the team coordinate and collaborate
