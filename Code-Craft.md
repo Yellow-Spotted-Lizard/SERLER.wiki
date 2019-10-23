@@ -2,16 +2,28 @@
 
 ## Intentionality Programming 
 
+It is a good practice to name the functions, classes, variables showing their intentions. With this approach the code can be self-documented and more readable.
+
+This is a function with the name `disposeStudies` which clearly showing what it does.
+
 ![](img/code-craft/intent-func-name.png)
+
+The following function shows it does a "signout". Without this name, it is hard to tell this functionality from its body. 
+
 ![](img/code-craft/small-func-11.png)
+
+This is another example with intentional function name.
+
 ![](img/code-craft/small-func-12.png)
+
+The following snapshot shows two functions to "add" and "remove" filters. Without the names, it is hard to figure out what they do.
+
 ![](img/code-craft/small-func-1.png)
 
 ## Usage of Small Methods 
 
-Small methods are more readable and maintainable. We try to break our code into small functions and classes to get better modularity and readability. It's also easier to follow "single responsibility" principle with smaller functions or classes.
+Small methods are more readable and maintainable. We try to break our code into small functions and classes to get better modularity and readability. It's also easier to follow "single responsibility" principle with smaller functions or classes. Some examples from our code are listed as follows. Some small functions even only contains a single line but it is good abstraction and greatly improved readability.
 
-![](img/code-craft/small-func-2.png)
 ![](img/code-craft/small-func-3.png)
 ![](img/code-craft/small-func-11.png)
 ![](img/code-craft/small-func-12.png)
@@ -22,8 +34,10 @@ We try to keep our test case short, simple and focusing on single aspect. One te
 
 ![](img/code-craft/small-testcase-1.png)
 ![](img/code-craft/small-testcase-2.png)
+![](img/code-craft/small-test-3.png)
+![](img/code-craft/small-test-4.png)
 
-## Coding Standards 
+## Coding Standards
 
 ### W3Schools JavaScript Coding Conventions
 
