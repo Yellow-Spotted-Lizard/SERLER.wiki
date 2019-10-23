@@ -1,4 +1,35 @@
-# Sprint 1 review meeting (Meeting 6)
+# Sprint 3 Planning Meeting - (Meeting 10)
+
+**Date**: 15-Oct-2019
+
+## Photo
+![Meeting-10](img/Meeting-10.jpeg)
+
+# Sprint 2 Retrospective - (Meeting 9)
+
+**Date**: 11-Oct-2019
+
+## Photo
+
+![Meeting-9](img/Meeting-9.jpg)
+
+# Sprint 2 Review  (Meeting 8)
+
+**Date**: 11-Oct-2019
+
+## Photo
+
+![Meeting-8-PO](img/Meeting-8-PO.jpeg)
+
+# Preparing to Sprint 2 Review (Meeting 7)
+
+**Date**: 11-Oct-2019
+
+## Photo
+
+![Meeting-7](img/Meeting-7.jpg)
+
+# Sprint 1 Review meeting (Meeting 6)
 
 **Date**: 1-Oct-2019
 
