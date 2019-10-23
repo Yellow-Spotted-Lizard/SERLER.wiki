@@ -12,9 +12,19 @@ This section will show evidence of the use of all tools used, including:
 
 We use Git/Github for software version control and code hosting. The link is <https://github.com/Yellow-Spotted-Lizard/SERLER>
 
-#### Screenshot of Github repository
+#### Screenshot of Git/Github repository
+
+Github repository:
 
 ![Github Repo](img/capacity-tools/github-screenshot.png)
+
+We installed VS Code extension of Git Graph to show Git history graphically. Here are the screenshots
+
+![Git History 1](img/capacity-tools/Gtt&#32;Tree&#32;1-5.png)
+![Git History 2](img/capacity-tools/Gtt&#32;Tree&#32;2-5.png)
+![Git History 3](img/capacity-tools/Gtt&#32;Tree&#32;3-5.png)
+![Git History 4](img/capacity-tools/Gtt&#32;Tree&#32;4-5.png)
+![Git History 5](img/capacity-tools/Gtt&#32;Tree&#32;5-5.png)
 
 #### Setup instructions
 
@@ -195,6 +205,23 @@ Then we can assert on the `title` property of one element by `res.body.should.be
 #### Run log
 
 ### Cucumber/Selenium
+
+We tried to introduce Cucumber and Selenium into our project for UI test. We are using selenium-cucumber-js to test UI. Selenium is a browser automation tool that simulates user interaction on front-end UI. Default selenium use chrome as its browser engine but also can be configured for other engines. However it has not been finished due to lack of time. The framework has been installed but the test case has not been implemented.
+
+#### Configuration file
+
+Library selenium-cucumber-js can be configured by a json file named 'selenium-cucumber-js.json', here is our file content:
+
+```json
+{
+    "steps": "./features/step-definitions",
+    "pageObjects": "./features/page-objects",
+    "sharedObjects": "./features/shared-objects",
+    "reports": "./features/reports",
+    "timeout": 50000
+}
+```
+
 
 ## Heroku
 
